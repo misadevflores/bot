@@ -1,0 +1,803 @@
+[
+  {
+    "ref": "a6d61302-08d3-435c-9f4e-b4c0b953549b",
+    "keyword": "7af65864494b12f0f7ef00589f4d3979",
+    "answer": "Hola",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "c22e4066d61d81721def9b25d8a397e8"
+  },
+  {
+    "ref": "ans_d1657e98-b407-4441-b620-f79638a2ae8c",
+    "keyword": "key_bd2f5529-5612-44f7-b730-90abd80c869a",
+    "answer": "🙌 ¡Hola! Soy *Misadev* 🤖, el asistente virtual de *Misadev Flores*.\nSoy *Desarrollador Web FullStack* con experiencia en proyectos personalizados.\n\n¿En qué puedo ayudarte hoy?\n1️⃣ Cotización de Proyecto Web\n2️⃣ Planes y Precios\n3️⃣ Servicios Disponibles\n4️⃣ Asesoría / Soporte Técnico\n5️⃣ Información General\n6️⃣ Ver Portafolio 🎨",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [
+        {
+          "ref": "key_fc60ae6f-ede7-4594-a13f-d2961397961c",
+          "keyword": [
+            "cotizar",
+            "cotización",
+            "propuesta",
+            "1"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "2b950339fb7b4037d0e3ab95dbf31de8"
+        },
+        {
+          "ref": "ans_e4b45cd1-31d1-4627-b406-fe522724a239",
+          "keyword": "key_fc60ae6f-ede7-4594-a13f-d2961397961c",
+          "answer": "📝 *Cotización de Proyecto Web*\n¡Excelente decisión! 💡 En *Misadev Flores* creamos sitios web, tiendas online y sistemas personalizados.\n\nVamos a realizar una pequeña cotización.\nPor favor, escribe tu *nombre completo*:",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "40c5b7c36419f3b342329450a4e159a9"
+        },
+        {
+          "ref": "ans_64afc3de-c824-45ed-9f9f-dbb20f83456a",
+          "keyword": "ans_e4b45cd1-31d1-4627-b406-fe522724a239",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "bdb40921d4de76e5d27355a3f92d7595"
+        },
+        {
+          "ref": "ans_5fb95db0-2236-40a0-b469-11b00681ac77",
+          "keyword": "ans_64afc3de-c824-45ed-9f9f-dbb20f83456a",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "9b4fdff1c6ff7979df01fb7c7e0bc260"
+        },
+        {
+          "ref": "ans_6fc4ce8c-a972-48da-90b0-1c32ea963c1f",
+          "keyword": "ans_5fb95db0-2236-40a0-b469-11b00681ac77",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "f796653501579e35f4f10cd310550fbd"
+        },
+        {
+          "ref": "ans_e1e709dd-3d00-4567-beb6-ff029045fcd2",
+          "keyword": "ans_6fc4ce8c-a972-48da-90b0-1c32ea963c1f",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "4e75b415d90cb6e63466dbbf9b14e15e"
+        },
+        {
+          "ref": "ans_1747a0ac-6e79-4570-9e76-12a409c72323",
+          "keyword": "ans_e1e709dd-3d00-4567-beb6-ff029045fcd2",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "ed91065769b2f7c94320d3ce7b812dbb"
+        },
+        {
+          "ref": "key_7974300b-a5e0-4fd5-972b-4b54b6525e25",
+          "keyword": [
+            "plan",
+            "planes",
+            "paquete",
+            "precio",
+            "2"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "77da9cf7de4a70d02569e637e04c8d5a"
+        },
+        {
+          "ref": "ans_9f763688-50d8-4efe-a4c8-48f82202c178",
+          "keyword": "key_7974300b-a5e0-4fd5-972b-4b54b6525e25",
+          "answer": "💰 *Planes de Desarrollo Web Misadev Flores*\n\n📦 *Paquete Emprende* — Ideal para pequeñas empresas:\n- Desarrollo web moderno\n- Formulario de contacto\n- SEO básico y soporte\n💵 3000 Bs\n\n⚙️ *Paquete Pro* — Ideal para medianas empresas:\n- Hosting incluido (.com / .net / .org)\n- SEO intermedio y animaciones\n💵 4200 Bs\n\n🚀 *Paquete Oro* — Ideal para grandes negocios:\n- Google Analytics y soporte premium\n- Optimización completa y branding\n💵 5200 Bs\n\n🔗 Más detalles: https://misadevflores.com",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "fe8a23420e578de610881f3d06fe5cf0"
+        },
+        {
+          "ref": "key_b3197509-0397-4c49-9bfd-6a0fd6e9cd9f",
+          "keyword": [
+            "servicios",
+            "servicio",
+            "3"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "150b0d2a37e88757118a2765a9fe552c"
+        },
+        {
+          "ref": "ans_2b81cdae-4ea6-429a-b5b4-32ea038c57a4",
+          "keyword": "key_b3197509-0397-4c49-9bfd-6a0fd6e9cd9f",
+          "answer": "🌟 *Servicios Misadev Flores*\n\n🚀 *Desarrollo Web*: Sitios modernos y responsivos\n🎨 *Diseño UX/UI*: Interfaces en Figma o Canva\n🗂️ *Sistemas Web Personalizados* con PHP y MySQL\n🤖 *Automatización y Chatbots* (como este 😉)\n📈 *SEO y Marketing Digital*\n\n🌐 https://misadevflores.com/servicios",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "13a9c370ed955cef7057976bca0aefd7"
+        },
+        {
+          "ref": "key_1add8139-c709-4b84-996c-d4ce35f03b62",
+          "keyword": [
+            "soporte",
+            "ayuda",
+            "problema",
+            "asesoría",
+            "asesoria",
+            "4"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "c90b068f83868cb2c62e6a52a08e9787"
+        },
+        {
+          "ref": "ans_7bdc0a67-b6f5-4e73-a12b-d34b38422762",
+          "keyword": "key_1add8139-c709-4b84-996c-d4ce35f03b62",
+          "answer": "🧠 *Soporte Técnico y Asesoría*\n¿Tienes un problema con tu sitio web o sistema?\nOfrecemos asistencia técnica y consultoría profesional para mantener tu plataforma funcionando al 100%.\n\n📧 soporte@misadevflores.com\n📱 WhatsApp: https://wa.me/591XXXXXXXX\n🌐 https://misadevflores.com/soporte",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "326e35ec80793f57c89d17f11f58ca8b"
+        },
+        {
+          "ref": "key_f433154c-8e7d-49fe-b95d-ad77a514480f",
+          "keyword": [
+            "info",
+            "informacion",
+            "información",
+            "5"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "46624d498a40760ccd18e9d949b61f04"
+        },
+        {
+          "ref": "ans_0bab74aa-c67d-4d58-be82-438c65219f2f",
+          "keyword": "key_f433154c-8e7d-49fe-b95d-ad77a514480f",
+          "answer": "📘 *Sobre Misadev Flores*\n\n👨‍💻 *Desarrollador Web FullStack* con +4 años de experiencia.\n🚀 Más de 20 proyectos completados y clientes felices.\n\nTecnologías: HTML, CSS, JavaScript, PHP, MySQL, WordPress, Next.js y más.\n\n🌐 https://misadevflores.com\n📧 contacto@misadevflores.com",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "2fba1865cdc30c8f991788a7a723fc32"
+        },
+        {
+          "ref": "key_b6996eb3-c581-41e4-8fcb-54b290ac7b52",
+          "keyword": [
+            "portafolio",
+            "portfolio",
+            "trabajos",
+            "6"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "1e2ae9abfcee8dd405c2364dba1a155d"
+        },
+        {
+          "ref": "ans_adaad425-a2f0-4201-bd53-5a97c352cf43",
+          "keyword": "key_b6996eb3-c581-41e4-8fcb-54b290ac7b52",
+          "answer": "🎨 *Portafolio Misadev Flores*\nAquí tienes una muestra de mis trabajos realizados:",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "36cd8b759729b6d5617663f39590aa66"
+        },
+        {
+          "ref": "ans_4d7e6238-6a2d-44e6-9991-aeec3c460834",
+          "keyword": "ans_adaad425-a2f0-4201-bd53-5a97c352cf43",
+          "answer": "💼 Ver más proyectos:\n🌐 https://misadevflores.com/portfolio",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "b1ef5fc072bd2331d85634fd359a45be"
+        },
+        {
+          "ref": "key_3e3a14e1-cc42-4cce-929c-d4ffc70b238a",
+          "keyword": [
+            "*"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "d2f719b4bdbb86b5075e2709a22fa3bb"
+        },
+        {
+          "ref": "ans_81944dd3-1b8d-4757-8aaf-e411c96fbcbc",
+          "keyword": "key_3e3a14e1-cc42-4cce-929c-d4ffc70b238a",
+          "answer": "🤖 Lo siento, no entendí lo que dijiste.\nPor favor, escribe *menu* para volver al inicio.",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "6633312b57371e80847c19b5e18b9137"
+        }
+      ],
+      "keyword": {},
+      "callback": false
+    },
+    "refSerialize": "d144ab61219022a0b9924a981c3f7200",
+    "from": "59173608632"
+  },
+  {
+    "ref": "c513b9ea-fcae-4045-b026-07be87f556b9",
+    "keyword": "d144ab61219022a0b9924a981c3f7200",
+    "answer": "1",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "290236b1d481a790a200ea6e94b2122a"
+  },
+  {
+    "ref": "ans_e4b45cd1-31d1-4627-b406-fe522724a239",
+    "keyword": "key_fc60ae6f-ede7-4594-a13f-d2961397961c",
+    "answer": "📝 *Cotización de Proyecto Web*\n¡Excelente decisión! 💡 En *Misadev Flores* creamos sitios web, tiendas online y sistemas personalizados.\n\nVamos a realizar una pequeña cotización.\nPor favor, escribe tu *nombre completo*:",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": true,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [],
+      "keyword": {},
+      "callback": true
+    },
+    "refSerialize": "40c5b7c36419f3b342329450a4e159a9",
+    "from": "59173608632"
+  },
+  {
+    "ref": "a5a95486-a98f-4f6b-9c70-3ffe46f2854b",
+    "keyword": "40c5b7c36419f3b342329450a4e159a9",
+    "answer": "Misael flores",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "53b9561903aa8112a0dc09bd2598675a"
+  },
+  {
+    "ref": "bdb76318-fe4a-4161-a28b-c677b314896e",
+    "keyword": null,
+    "answer": "Perfecto ✅ Ahora, ¿qué *tipo de proyecto* necesitas? (sitio web, tienda online, sistema, etc.)",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "delay": 0
+    },
+    "from": "59173608632",
+    "refSerialize": "209aa1ee86873d120a94fa6d6fd209af"
+  },
+  {
+    "ref": "1f19f299-bb1d-40c5-a71d-51b360edf447",
+    "keyword": "53b9561903aa8112a0dc09bd2598675a",
+    "answer": "Sitio web",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "be37b1fbc7e2ceffea61455e6bff22ce"
+  },
+  {
+    "ref": "22aa7d63-5137-447b-a64b-ea319171719e",
+    "keyword": "be37b1fbc7e2ceffea61455e6bff22ce",
+    "answer": "sistema",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "803ae8994d3ee1b6eed2d3b0bd71ea21"
+  },
+  {
+    "ref": "ans_d1657e98-b407-4441-b620-f79638a2ae8c",
+    "keyword": "key_bd2f5529-5612-44f7-b730-90abd80c869a",
+    "answer": "🙌 ¡Hola! Soy *Misadev* 🤖, el asistente virtual de *Misadev Flores*.\nSoy *Desarrollador Web FullStack* con experiencia en proyectos personalizados.\n\n¿En qué puedo ayudarte hoy?\n1️⃣ Cotización de Proyecto Web\n2️⃣ Planes y Precios\n3️⃣ Servicios Disponibles\n4️⃣ Asesoría / Soporte Técnico\n5️⃣ Información General\n6️⃣ Ver Portafolio 🎨",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [
+        {
+          "ref": "key_fc60ae6f-ede7-4594-a13f-d2961397961c",
+          "keyword": [
+            "cotizar",
+            "cotización",
+            "propuesta",
+            "1"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "2b950339fb7b4037d0e3ab95dbf31de8"
+        },
+        {
+          "ref": "ans_e4b45cd1-31d1-4627-b406-fe522724a239",
+          "keyword": "key_fc60ae6f-ede7-4594-a13f-d2961397961c",
+          "answer": "📝 *Cotización de Proyecto Web*\n¡Excelente decisión! 💡 En *Misadev Flores* creamos sitios web, tiendas online y sistemas personalizados.\n\nVamos a realizar una pequeña cotización.\nPor favor, escribe tu *nombre completo*:",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "40c5b7c36419f3b342329450a4e159a9"
+        },
+        {
+          "ref": "ans_64afc3de-c824-45ed-9f9f-dbb20f83456a",
+          "keyword": "ans_e4b45cd1-31d1-4627-b406-fe522724a239",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "bdb40921d4de76e5d27355a3f92d7595"
+        },
+        {
+          "ref": "ans_5fb95db0-2236-40a0-b469-11b00681ac77",
+          "keyword": "ans_64afc3de-c824-45ed-9f9f-dbb20f83456a",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "9b4fdff1c6ff7979df01fb7c7e0bc260"
+        },
+        {
+          "ref": "ans_6fc4ce8c-a972-48da-90b0-1c32ea963c1f",
+          "keyword": "ans_5fb95db0-2236-40a0-b469-11b00681ac77",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "f796653501579e35f4f10cd310550fbd"
+        },
+        {
+          "ref": "ans_e1e709dd-3d00-4567-beb6-ff029045fcd2",
+          "keyword": "ans_6fc4ce8c-a972-48da-90b0-1c32ea963c1f",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "4e75b415d90cb6e63466dbbf9b14e15e"
+        },
+        {
+          "ref": "ans_1747a0ac-6e79-4570-9e76-12a409c72323",
+          "keyword": "ans_e1e709dd-3d00-4567-beb6-ff029045fcd2",
+          "answer": "",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": true,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": true
+          },
+          "refSerialize": "ed91065769b2f7c94320d3ce7b812dbb"
+        },
+        {
+          "ref": "key_7974300b-a5e0-4fd5-972b-4b54b6525e25",
+          "keyword": [
+            "plan",
+            "planes",
+            "paquete",
+            "precio",
+            "2"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "77da9cf7de4a70d02569e637e04c8d5a"
+        },
+        {
+          "ref": "ans_9f763688-50d8-4efe-a4c8-48f82202c178",
+          "keyword": "key_7974300b-a5e0-4fd5-972b-4b54b6525e25",
+          "answer": "💰 *Planes de Desarrollo Web Misadev Flores*\n\n📦 *Paquete Emprende* — Ideal para pequeñas empresas:\n- Desarrollo web moderno\n- Formulario de contacto\n- SEO básico y soporte\n💵 3000 Bs\n\n⚙️ *Paquete Pro* — Ideal para medianas empresas:\n- Hosting incluido (.com / .net / .org)\n- SEO intermedio y animaciones\n💵 4200 Bs\n\n🚀 *Paquete Oro* — Ideal para grandes negocios:\n- Google Analytics y soporte premium\n- Optimización completa y branding\n💵 5200 Bs\n\n🔗 Más detalles: https://misadevflores.com",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "fe8a23420e578de610881f3d06fe5cf0"
+        },
+        {
+          "ref": "key_b3197509-0397-4c49-9bfd-6a0fd6e9cd9f",
+          "keyword": [
+            "servicios",
+            "servicio",
+            "3"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "150b0d2a37e88757118a2765a9fe552c"
+        },
+        {
+          "ref": "ans_2b81cdae-4ea6-429a-b5b4-32ea038c57a4",
+          "keyword": "key_b3197509-0397-4c49-9bfd-6a0fd6e9cd9f",
+          "answer": "🌟 *Servicios Misadev Flores*\n\n🚀 *Desarrollo Web*: Sitios modernos y responsivos\n🎨 *Diseño UX/UI*: Interfaces en Figma o Canva\n🗂️ *Sistemas Web Personalizados* con PHP y MySQL\n🤖 *Automatización y Chatbots* (como este 😉)\n📈 *SEO y Marketing Digital*\n\n🌐 https://misadevflores.com/servicios",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "13a9c370ed955cef7057976bca0aefd7"
+        },
+        {
+          "ref": "key_1add8139-c709-4b84-996c-d4ce35f03b62",
+          "keyword": [
+            "soporte",
+            "ayuda",
+            "problema",
+            "asesoría",
+            "asesoria",
+            "4"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "c90b068f83868cb2c62e6a52a08e9787"
+        },
+        {
+          "ref": "ans_7bdc0a67-b6f5-4e73-a12b-d34b38422762",
+          "keyword": "key_1add8139-c709-4b84-996c-d4ce35f03b62",
+          "answer": "🧠 *Soporte Técnico y Asesoría*\n¿Tienes un problema con tu sitio web o sistema?\nOfrecemos asistencia técnica y consultoría profesional para mantener tu plataforma funcionando al 100%.\n\n📧 soporte@misadevflores.com\n📱 WhatsApp: https://wa.me/591XXXXXXXX\n🌐 https://misadevflores.com/soporte",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "326e35ec80793f57c89d17f11f58ca8b"
+        },
+        {
+          "ref": "key_f433154c-8e7d-49fe-b95d-ad77a514480f",
+          "keyword": [
+            "info",
+            "informacion",
+            "información",
+            "5"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "46624d498a40760ccd18e9d949b61f04"
+        },
+        {
+          "ref": "ans_0bab74aa-c67d-4d58-be82-438c65219f2f",
+          "keyword": "key_f433154c-8e7d-49fe-b95d-ad77a514480f",
+          "answer": "📘 *Sobre Misadev Flores*\n\n👨‍💻 *Desarrollador Web FullStack* con +4 años de experiencia.\n🚀 Más de 20 proyectos completados y clientes felices.\n\nTecnologías: HTML, CSS, JavaScript, PHP, MySQL, WordPress, Next.js y más.\n\n🌐 https://misadevflores.com\n📧 contacto@misadevflores.com",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "2fba1865cdc30c8f991788a7a723fc32"
+        },
+        {
+          "ref": "key_b6996eb3-c581-41e4-8fcb-54b290ac7b52",
+          "keyword": [
+            "portafolio",
+            "portfolio",
+            "trabajos",
+            "6"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "1e2ae9abfcee8dd405c2364dba1a155d"
+        },
+        {
+          "ref": "ans_adaad425-a2f0-4201-bd53-5a97c352cf43",
+          "keyword": "key_b6996eb3-c581-41e4-8fcb-54b290ac7b52",
+          "answer": "🎨 *Portafolio Misadev Flores*\nAquí tienes una muestra de mis trabajos realizados:",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "36cd8b759729b6d5617663f39590aa66"
+        },
+        {
+          "ref": "ans_4d7e6238-6a2d-44e6-9991-aeec3c460834",
+          "keyword": "ans_adaad425-a2f0-4201-bd53-5a97c352cf43",
+          "answer": "💼 Ver más proyectos:\n🌐 https://misadevflores.com/portfolio",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "b1ef5fc072bd2331d85634fd359a45be"
+        },
+        {
+          "ref": "key_3e3a14e1-cc42-4cce-929c-d4ffc70b238a",
+          "keyword": [
+            "*"
+          ],
+          "options": {
+            "sensitive": false,
+            "regex": false
+          },
+          "refSerialize": "d2f719b4bdbb86b5075e2709a22fa3bb"
+        },
+        {
+          "ref": "ans_81944dd3-1b8d-4757-8aaf-e411c96fbcbc",
+          "keyword": "key_3e3a14e1-cc42-4cce-929c-d4ffc70b238a",
+          "answer": "🤖 Lo siento, no entendí lo que dijiste.\nPor favor, escribe *menu* para volver al inicio.",
+          "options": {
+            "media": null,
+            "buttons": [],
+            "capture": false,
+            "child": null,
+            "delay": 0,
+            "idle": null,
+            "ref": null,
+            "nested": [],
+            "keyword": {},
+            "callback": false
+          },
+          "refSerialize": "6633312b57371e80847c19b5e18b9137"
+        }
+      ],
+      "keyword": {},
+      "callback": false
+    },
+    "refSerialize": "d144ab61219022a0b9924a981c3f7200",
+    "from": "59173608632"
+  },
+  {
+    "ref": "ab3a1fb5-0764-4db2-9b99-a278ed0ad709",
+    "keyword": "d144ab61219022a0b9924a981c3f7200",
+    "answer": "2",
+    "options": {},
+    "from": "59173608632",
+    "refSerialize": "2294c3d08b53a6effa5df696a15b9d30"
+  },
+  {
+    "ref": "ans_9f763688-50d8-4efe-a4c8-48f82202c178",
+    "keyword": "key_7974300b-a5e0-4fd5-972b-4b54b6525e25",
+    "answer": "💰 *Planes de Desarrollo Web Misadev Flores*\n\n📦 *Paquete Emprende* — Ideal para pequeñas empresas:\n- Desarrollo web moderno\n- Formulario de contacto\n- SEO básico y soporte\n💵 3000 Bs\n\n⚙️ *Paquete Pro* — Ideal para medianas empresas:\n- Hosting incluido (.com / .net / .org)\n- SEO intermedio y animaciones\n💵 4200 Bs\n\n🚀 *Paquete Oro* — Ideal para grandes negocios:\n- Google Analytics y soporte premium\n- Optimización completa y branding\n💵 5200 Bs\n\n🔗 Más detalles: https://misadevflores.com",
+    "options": {
+      "media": null,
+      "buttons": [],
+      "capture": false,
+      "child": null,
+      "delay": 0,
+      "idle": null,
+      "ref": null,
+      "nested": [],
+      "keyword": {},
+      "callback": false
+    },
+    "refSerialize": "fe8a23420e578de610881f3d06fe5cf0",
+    "from": "59173608632"
+  }
+]
